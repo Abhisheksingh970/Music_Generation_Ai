@@ -1,0 +1,5 @@
+torch>=2.2
+music21>=9.1
+pretty_midi>=0.2.11
+numpy
+scipy
